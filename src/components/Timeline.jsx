@@ -27,7 +27,7 @@ export default function Timeline() {
           </h5>
           <h6 className="vertical-timeline-element-subtitle">Des Moines, IA</h6>
           <p>
-            a. Developing FHIR R4 APIs for CMS Interoperability and Prior Authorization compliance (CMS-0057-F) — Patient Access, Provider Access, and Payer-to-Payer data exchange ahead of the January 2027 enforcement deadline.
+            a. Developing FHIR R4 APIs for CMS Interoperability and Prior Authorization compliance (CMS-0057-F) — the federal rule covering Patient Access, Provider Access, and Payer-to-Payer data exchange.
           </p>
           <p>
             b. Mapping payer claims, clinical, and member enrollment data to US Core and Da Vinci profiles, validating resource conformance against implementation guide requirements.
@@ -51,16 +51,16 @@ export default function Timeline() {
           </h5>
           <h6 className="vertical-timeline-element-subtitle">Des Moines, IA</h6>
           <p>
-            a. Rearchitected a monolithic stored-procedure chain into a modular, event-driven ELT pipeline for PBM data — cutting migration cycles from 18+ months to on-demand.
+            a. Rearchitected a batch-oriented data process into a modular, event-driven ELT pipeline — turning long migration cycles into an on-demand capability.
           </p>
           <p>
-            b. Captured 99% of group membership deltas in real time and built a full-file reconciliation API for CVS pre-submission validation against Facets.
+            b. Built near-complete, real-time change capture and a full-file reconciliation API that validates data before it is exchanged with external partners.
           </p>
           <p>
-            c. Delivered a versioned enterprise benefit API achieving sub-second response times against a 10-second legacy baseline while maintaining backward compatibility for 24/7 member and provider access.
+            c. Delivered a versioned enterprise benefit API with sub-second response times and roughly 10x lower latency, while maintaining backward compatibility for always-on consumers.
           </p>
           <p>
-            d. Consolidated redundant benefit implementations across teams into a single reusable service — eliminating duplicate engineering effort and establishing a single source of truth.
+            d. Consolidated shared business logic into a single reusable service — reducing duplicate engineering effort and establishing a single source of truth.
           </p>
         </VerticalTimelineElement>
 
@@ -78,15 +78,15 @@ export default function Timeline() {
           </h5>
           <h6 className="vertical-timeline-element-subtitle">Des Moines, IA</h6>
           <p>
-            a. Built a phishing detection Outlook plugin with XML and
-            JavaScript; significantly reduced manual reporting time for suspicious emails.
+            a. Built an internal security tool with JavaScript that made it
+            significantly faster for employees to report suspicious emails.
           </p>
           <p>
-            b. Deployed Python-based compliance scripts via Terraform to
-            automate cloud resource checks.
+            b. Automated cloud compliance checks using Python and
+            infrastructure as code.
           </p>
-         <p>c. Integrated log analysis pipelines to improve response time and meaningfully reduce manual threat triaging effort.</p>
-          <p>d. Enabled role-based audit and visibility over cloud infrastructure by automating policy checks and reporting pipelines.</p>
+         <p>c. Built data pipelines that supported security operations and meaningfully reduced manual effort.</p>
+          <p>d. Improved cloud governance through automated reporting.</p>
         </VerticalTimelineElement>
 
         <VerticalTimelineElement
@@ -102,9 +102,9 @@ export default function Timeline() {
             Wellmark Blue Cross and Blue Shield, Full-time
           </h5>
           <h6 className="vertical-timeline-element-subtitle">Des Moines, IA</h6>
-         <p>a. Modernized a legacy insurance demo site using Angular, fixing broken routes, improving component reusability, and ensuring mobile responsiveness.</p>
+         <p>a. Modernized a web application using Angular, improving navigation, component reusability, and mobile responsiveness.</p>
           <p>b. Integrated Google Maps API to support real-time location search for providers and hospitals.</p>
-          <p>c. Automated biannual data feed ingestion, replacing manual file uploads and reducing data errors.</p>
+          <p>c. Automated recurring data feed ingestion, replacing manual steps and improving data quality.</p>
           <p>d. Improved collaboration with UI/UX team to refine wireframes, ensuring a seamless product rollout with minimal post-release bugs.</p>
         </VerticalTimelineElement>
 
@@ -121,10 +121,10 @@ export default function Timeline() {
             Wellmark Blue Cross and Blue Shield, Full-time
           </h5>
           <h6 className="vertical-timeline-element-subtitle">Des Moines, IA</h6>
-          <p>a. Automated plan, product, and rate uploads via Angular UI and AWS Lambda-triggered batch jobs, replacing MySQL scripts.</p>
+          <p>a. Automated business data uploads with an Angular UI and serverless AWS batch jobs, replacing a manual process.</p>
           <p>b. Introduced JSON-based middleware to validate and transform Excel uploads into structured records.</p>
           <p>c. Enabled detailed error logging and inline feedback for end users, increasing productivity and accuracy.</p>
-          <p>d. Helped reduce processing time from 3 months to a few hours, saving $180K annually.</p>
+          <p>d. Helped reduce processing time from months to hours, with significant annual cost savings.</p>
         </VerticalTimelineElement>
 
         <VerticalTimelineElement
@@ -140,7 +140,7 @@ export default function Timeline() {
             Wellmark Blue Cross and Blue Shield, Full-time
           </h5>
           <h6 className="vertical-timeline-element-subtitle">Des Moines, IA</h6>
-           <p>a. Built a production-ready Angular dashboard for agents to view Medicare enrollment status and manage book of business.</p>
+           <p>a. Built a production-ready Angular dashboard for agents to view enrollment status and manage their clients.</p>
           <p>b. Implemented backend with Lambda and MySQL to automate enrollment data retrieval and updates.</p>
           <p>c. Added filtering, export, and data visualization features for agents to monitor plan-level engagement.</p>
           <p>d. Conducted comprehensive testing and performance tuning to ensure reliability and scalability.</p>
@@ -161,7 +161,7 @@ export default function Timeline() {
           <h6 className="vertical-timeline-element-subtitle">Des Moines, IA</h6>
         <p>a. Automated AWS resource provisioning with reusable templates, improving cloud deployment consistency and speed across teams.</p>
           <p>b. Built Python scripts to streamline cloud build and deployment pipelines across multiple teams.</p>
-          <p>c. Managed SSL/TLS certificate renewals across AWS and on-prem environments with 0% downtime.</p>
+          <p>c. Managed certificate renewals across environments with zero downtime.</p>
           <p>d. Partnered with DevOps teams to optimize infrastructure workflows and incident tracking.</p>
         </VerticalTimelineElement>
 

@@ -24,10 +24,10 @@ export default function About() {
         Since then, I've spent 4+ years at Wellmark Blue Cross Blue Shield building
         production ELT pipelines, event-driven microservices, and FHIR R4
         interoperability APIs that move healthcare data at enterprise scale. Delivered
-        outcomes include cutting PBM migration cycles from 18 months to on-demand, a
-        10x API latency improvement, and $180K in annual cost avoidance. Currently
-        building the Patient Access and Payer-to-Payer APIs for CMS-0057-F compliance
-        going live in January 2027.
+        outcomes include turning long data migration cycles into an on-demand
+        capability, a 10x API latency improvement, and significant annual cost savings.
+        Currently building healthcare interoperability APIs aligned with the federal
+        CMS-0057-F rule.
         <br />
         <br />
         Lately I've been going deeper into AI: RAG pipelines, LLM APIs, and agentic
